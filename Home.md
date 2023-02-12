@@ -1,1 +1,1 @@
-Welcome to the whucardflow wiki!
+文档：https://github.com/SkyBird233/whucardflow/wiki/Doc
