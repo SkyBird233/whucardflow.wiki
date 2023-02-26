@@ -31,7 +31,7 @@
 至于数据记录与分析应该交给更专业软件没必要硬造轮子。
 
 ## 输出
-钱迹需要的 uri 格式参考[官方文档](https://docs.qianjiapp.com/plugin/auto_tasker.html) 拼接即可，在 Android 设备上使用 Termux 调用 uri，配合 Tasker 实现自动执行。可惜这种方式程序似乎无法获取调用情况，即使失败也只有 Toast 提示。~~建议换记账方式。~~
+钱迹需要的 uri 格式参考[官方文档](https://docs.qianjiapp.com/plugin/auto_tasker.html) 拼接即可，在 Android 设备上使用 Termux 调用 uri，配合 Tasker 实现自动执行。可惜钱迹只对 Android 开放了自动化接口，且这种方式程序似乎无法获取调用情况，即使失败也只有 Toast 提示。~~建议换记账方式。~~
 命令行输出方便观察与调试，csv 格式处理与导入较为方便，于是也都提供了
 
 ## 配置
